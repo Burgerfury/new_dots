@@ -1,0 +1,78 @@
+
+$volbar1: rgba(100,110,100,0.9);
+$volbar2: #b8bb26 ;
+$volbar3: #bd8398;
+$orange: rgba(250,173,1,1.0);
+//Global Styles
+.bar-main {
+	color: #b0b4bc;
+	background-color: rgba(100,110,100,0.01);
+	padding: 0px 5px 0px 5px;
+	margin-bottom: 0px;
+	border-bottom: 2px solid rgba(#cccccc, 0.18);
+}
+.side-stuff{
+	margin-right: 20px;
+}
+.volume {
+	scale trough{
+	  background-color: #2E3440;
+	  border-radius: 9px;
+	  min-height: 5px;
+	  min-width: 70px;
+	  margin: 5px 15px 5px 5px;
+		}
+	scale trough highlight{
+    border-radius: 5px;
+		background-image: linear-gradient(to right,$volbar2 20%, $orange 100% *50);
+		border: 1px solid rgba(#b0b4bc,0.7);
+	}
+	slider{
+	  background-color: rgba(#b0b4bc,0.3);
+		margin: -6px -11px -6px -1px;
+		border-radius: 10px;
+		border: 2px solid rgba(#b0b4bc,0.7);
+	}
+	slider:hover{
+		background-color: rgba(#b0b4bc,0.6);
+	}
+}
+.butt{
+	padding: 0px 0px 0px 0px;
+	border-radius: 5;
+	min-width: 30px;
+	min-height: 30px;
+	border: 2px solid rgba(#cccccc,0);
+}
+.butt:hover{
+	background: rgba(200,200,180,0.1);
+	border: 2px solid rgba(#cccccc,0.5);
+}
+.bar-section {
+	background-color: rgba(200, 200, 200, 0.5);
+	border-radius: 5;
+}
+
+.sep {
+	color: $orange;
+}
+.time {
+	color: rgba(200,150,100,0.9);
+	font-weight: bold;
+	padding-right: 20px;
+}
+
+.alert {
+	color: #aa5555;
+	padding: 5px;
+}
+.regular {
+	color: #b0b4bc;
+	padding: 5px;
+}
+.active-workspace {
+	background-color: rgba(150, 150, 150, 0.4);
+	border-radius: 10;
+	padding-left: 10px;
+	padding-right: 10px;
+}
